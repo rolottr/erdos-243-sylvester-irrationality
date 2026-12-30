@@ -1,0 +1,8 @@
+Erdős #243: A rational seed equivalence and Sylvester rigidity criteria
+Copyright 2026 Nicolas Fernando Martini <nmartini.dev@gmail.com>
+
+checks/upstream.txt is the statement header of Erdos243.erdos_243 from
+FormalConjectures/ErdosProblems/243.lean, with the proof omitted.
+Copyright 2025 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0.
+https://github.com/google-deepmind/formal-conjectures/blob/afa871bc41c37d66121cea679f4e2c3553ac5e7a/FormalConjectures/ErdosProblems/243.lean

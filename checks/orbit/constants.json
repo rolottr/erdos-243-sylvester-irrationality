@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "cases": 6300,
+    "start": 1009,
+    "steps": 50
+  },
+  "script": "verify.py",
+  "script_sha256": "7850376c8a43ced5055a81e92f7761da42c5a68231ecef9a1e8ca4be038e75af"
+}
